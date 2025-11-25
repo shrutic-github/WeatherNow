@@ -1,0 +1,78 @@
+# ==========================
+# Node
+# ==========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun.lockb
+
+# ==========================
+# Environment Keys
+# ==========================
+.env
+.env.local
+.env.production
+.env.development
+.env.test
+
+# Supabase (if used)
+.supabase
+
+# ==========================
+# Vite / React Build Outputs
+# ==========================
+dist/
+build/
+*.cache
+.cache/
+.vite/
+.vite-cache/
+storybook-static/
+
+# ==========================
+# Logs
+# ==========================
+logs
+*.log
+*.log.*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ==========================
+# OS / Editor Files
+# ==========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# ==========================
+# Temporary
+# ==========================
+*.tmp
+*.temp
+*.bak
+
+# ==========================
+# ZIPs / Transfers
+# ==========================
+*.zip
+*.rar
+
+# ==========================
+# TypeScript
+# ==========================
+*.tsbuildinfo
+
+# ==========================
+# Local Build Artifacts
+# ==========================
+coverage/
+.out/
+temp/
